@@ -21,7 +21,7 @@ const geraete = [
   {
     key: "macbook",
     href: "/reparatur/macbook",
-    fertig: false,
+    fertig: true,
     icon: Laptop,
     name: "MacBook",
     titel: "MacBook Reparatur",
