@@ -206,6 +206,7 @@ export const repairDropdownLinks = [
   { href: "/reparatur/iphone",  label: "iPhone Reparatur" },
   { href: "/reparatur/ipad",    label: "iPad Reparatur" },
   { href: "/reparatur/samsung", label: "Samsung Reparatur" },
+  { href: "/reparatur/macbook-laptop-pc", label: "MacBook, Laptop & PC" },
   { href: "/reparatur/pixel",   label: "Google Pixel Reparatur" },
   { href: "/reparatur/oneplus", label: "OnePlus Reparatur" },
 ];

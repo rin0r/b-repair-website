@@ -10,6 +10,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/leistungen", priority: 0.8 },
     { path: "/preisliste", priority: 0.8 },
     { path: "/preisrechner", priority: 0.8 },
+    { path: "/reparatur/macbook-laptop-pc", priority: 0.9 },
     { path: "/kontakt", priority: 0.7 },
     { path: "/impressum", priority: 0.3 },
     { path: "/datenschutz", priority: 0.3 },
