@@ -31,7 +31,7 @@ const geraete = [
   {
     key: "laptop",
     href: "/reparatur/laptop",
-    fertig: false,
+    fertig: true,
     icon: LaptopMinimal,
     name: "Laptop",
     titel: "Laptop Reparatur",
