@@ -26,7 +26,7 @@ const geraete = [
     name: "MacBook",
     titel: "MacBook Reparatur",
     text: "MacBook Air und MacBook Pro, Intel und Apple Silicon (M1 bis M5): Display, Akku, Tastatur, Trackpad, Ladeanschluss und Flüssigkeitsschäden.",
-    tags: ["MacBook Air", "MacBook Pro", "Akku", "Display"],
+    tags: ["Air", "Pro", "Akku", "Display"],
   },
   {
     key: "laptop",
@@ -36,7 +36,7 @@ const geraete = [
     name: "Laptop",
     titel: "Laptop Reparatur",
     text: "Windows-Notebooks von HP, Lenovo, Dell, ASUS, Acer, MSI und Microsoft Surface: Bildschirm, Akku, Ladebuchse, Lüfter, SSD-Upgrade und Windows-Probleme.",
-    tags: ["HP", "Lenovo", "Dell", "ASUS", "Surface"],
+    tags: ["HP", "Lenovo", "Dell", "ASUS"],
   },
   {
     key: "pc",
@@ -226,9 +226,10 @@ export default function MacbookLaptopPcPage() {
                   </div>
                   <h3 className="font-headline text-2xl text-brand-primary mb-2">{g.titel}</h3>
                   <p className="font-sans text-brand-gray text-sm leading-relaxed mb-5 flex-1">{g.text}</p>
-                  <div className="flex flex-wrap gap-1.5 mb-5">
+                  {/* Immer vier kurze Stichworte, damit jede Karte genau eine Reihe hat. */}
+                  <div className="grid grid-cols-4 gap-1.5 mb-5">
                     {g.tags.map((t) => (
-                      <span key={t} className="px-2 py-1 rounded-md bg-brand-surface text-brand-gray text-[11px] font-sans font-bold">
+                      <span key={t} className="px-1 py-1 rounded-md bg-brand-surface text-brand-gray text-[11px] font-sans font-bold text-center truncate group-hover:bg-brand-accent/10 group-hover:text-brand-primary transition-colors">
                         {t}
                       </span>
                     ))}
@@ -240,7 +241,7 @@ export default function MacbookLaptopPcPage() {
                 </>
               );
               const klassen =
-                "group flex flex-col p-7 rounded-2xl bg-white border border-brand-border shadow-sm hover:border-brand-accent hover:shadow-md transition-all";
+                "group flex flex-col p-7 rounded-2xl bg-white border border-brand-border shadow-sm transition-all duration-300 ease-out hover:scale-[1.03] hover:border-brand-accent hover:ring-2 hover:ring-brand-accent hover:shadow-xl hover:shadow-brand-accent/15 focus-visible:scale-[1.03] focus-visible:ring-2 focus-visible:ring-brand-accent focus-visible:outline-none motion-reduce:hover:scale-100";
               return g.fertig ? (
                 <Link key={g.key} href={g.href} className={klassen}>
                   {inhalt}
