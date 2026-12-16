@@ -1,0 +1,598 @@
+{
+  "_hinweis": "Preise MacBook-Reparatur. Zahl = Fixpreis in CHF, {\"ab\": Zahl} = Startpreis, null = auf Anfrage (WhatsApp). 'quelle' = woher der Preis stammt (Repair&Shop, Stand 16.12.2026).",
+  "modelle": {
+    "macbook-air-15-m4-2025": {
+      "name": "MacBook Air 15″ M4 (2025)",
+      "quelle": [],
+      "display": null,
+      "akku": null,
+      "tastatur": null,
+      "trackpad": null,
+      "ladeanschluss": null,
+      "lautsprecher": null,
+      "reinigung": null,
+      "software": null
+    },
+    "macbook-air-13-m4-2025": {
+      "name": "MacBook Air 13″ M4 (2025)",
+      "quelle": [],
+      "display": null,
+      "akku": null,
+      "tastatur": null,
+      "trackpad": null,
+      "ladeanschluss": null,
+      "lautsprecher": null,
+      "reinigung": null,
+      "software": null
+    },
+    "macbook-air-15-m3-2024": {
+      "name": "MacBook Air 15″ M3 (2024)",
+      "quelle": [
+        "MacBook Air 15 Zoll M3 (2024) (A3114)"
+      ],
+      "display": null,
+      "akku": 249,
+      "tastatur": 299,
+      "trackpad": 169,
+      "ladeanschluss": 149,
+      "lautsprecher": 119,
+      "reinigung": null,
+      "software": null
+    },
+    "macbook-air-13-m3-2024": {
+      "name": "MacBook Air 13″ M3 (2024)",
+      "quelle": [
+        "MacBook Air 13 Zoll M3 (2024) (A3113)"
+      ],
+      "display": 549,
+      "akku": 219,
+      "tastatur": 299,
+      "trackpad": 169,
+      "ladeanschluss": 149,
+      "lautsprecher": 119,
+      "reinigung": null,
+      "software": null
+    },
+    "macbook-air-15-m2-2023": {
+      "name": "MacBook Air 15″ M2 (2023)",
+      "quelle": [
+        "MacBook Air 15 Zoll M2 (2023) (A2941)"
+      ],
+      "display": null,
+      "akku": 229,
+      "tastatur": 299,
+      "trackpad": 169,
+      "ladeanschluss": 149,
+      "lautsprecher": 119,
+      "reinigung": null,
+      "software": null
+    },
+    "macbook-air-13-m2-2022": {
+      "name": "MacBook Air 13″ M2 (2022)",
+      "quelle": [
+        "MacBook Air 13 Zoll M2 (2022) (A2681)"
+      ],
+      "display": 699,
+      "akku": 199,
+      "tastatur": 299,
+      "trackpad": 169,
+      "ladeanschluss": 149,
+      "lautsprecher": 119,
+      "reinigung": null,
+      "software": null
+    },
+    "macbook-air-13-m1-2020": {
+      "name": "MacBook Air 13″ M1 (2020)",
+      "quelle": [
+        "MacBook Air 13 Zoll M1 (2020) (A2337)"
+      ],
+      "display": 649,
+      "akku": 179,
+      "tastatur": 249,
+      "trackpad": 139,
+      "ladeanschluss": 119,
+      "lautsprecher": 119,
+      "reinigung": null,
+      "software": null
+    },
+    "macbook-air-13-retina-intel-2020": {
+      "name": "MacBook Air 13″ Retina Intel (2020)",
+      "quelle": [
+        "MacBook Air Retina 13 Zoll (2020) (A2179)"
+      ],
+      "display": 599,
+      "akku": 179,
+      "tastatur": 249,
+      "trackpad": 139,
+      "ladeanschluss": 119,
+      "lautsprecher": 119,
+      "reinigung": null,
+      "software": null
+    },
+    "macbook-air-13-retina-2018-2019": {
+      "name": "MacBook Air 13″ Retina (2018–2019)",
+      "quelle": [
+        "MacBook Air Retina 13 Zoll (2018) (A1932)",
+        "MacBook Air Retina 13 Zoll (2019) (A1932)"
+      ],
+      "display": {
+        "ab": 359
+      },
+      "akku": 169,
+      "tastatur": 249,
+      "trackpad": 139,
+      "ladeanschluss": 119,
+      "lautsprecher": 119,
+      "reinigung": null,
+      "software": null
+    },
+    "macbook-air-13-2013-2017": {
+      "name": "MacBook Air 13″ (2013–2017)",
+      "quelle": [
+        "MacBook Air 13 Zoll (2017) (A1466)",
+        "MacBook Air 13 Zoll (Anfang 2014) (A1466)",
+        "MacBook Air 13 Zoll (Anfang 2015) (A1466)",
+        "MacBook Air 13 Zoll (Mitte 2013) (A1466)"
+      ],
+      "display": {
+        "ab": 219
+      },
+      "akku": {
+        "ab": 129
+      },
+      "tastatur": 249,
+      "trackpad": 139,
+      "ladeanschluss": 119,
+      "lautsprecher": 119,
+      "reinigung": null,
+      "software": null
+    },
+    "macbook-pro-14-m5-pro-max-2026": {
+      "name": "MacBook Pro 14″ M5 Pro/Max (2026)",
+      "quelle": [
+        "MacBook Pro 14 Zoll M5 Max 2026 (A3185)",
+        "MacBook Pro 14 Zoll M5 Pro 2026 (A3185)"
+      ],
+      "display": null,
+      "akku": 279,
+      "tastatur": 399,
+      "trackpad": 219,
+      "ladeanschluss": 199,
+      "lautsprecher": 149,
+      "reinigung": null,
+      "software": null
+    },
+    "macbook-pro-14-m5-2025": {
+      "name": "MacBook Pro 14″ M5 (2025)",
+      "quelle": [
+        "MacBook Pro 14 Zoll M5 2025 (A3112)"
+      ],
+      "display": null,
+      "akku": 279,
+      "tastatur": 399,
+      "trackpad": 219,
+      "ladeanschluss": 199,
+      "lautsprecher": 149,
+      "reinigung": null,
+      "software": null
+    },
+    "macbook-pro-14-m4-pro-max-2024": {
+      "name": "MacBook Pro 14″ M4 Pro/Max (2024)",
+      "quelle": [
+        "MacBook Pro 14 Zoll M4 Max 2024 (A3185)"
+      ],
+      "display": null,
+      "akku": 279,
+      "tastatur": 225,
+      "trackpad": 219,
+      "ladeanschluss": 199,
+      "lautsprecher": 149,
+      "reinigung": null,
+      "software": null
+    },
+    "macbook-pro-14-m4-2024": {
+      "name": "MacBook Pro 14″ M4 (2024)",
+      "quelle": [
+        "MacBook Pro 14 Zoll M4 2024 (A3112)"
+      ],
+      "display": null,
+      "akku": 279,
+      "tastatur": 399,
+      "trackpad": 219,
+      "ladeanschluss": 199,
+      "lautsprecher": 149,
+      "reinigung": null,
+      "software": null
+    },
+    "macbook-pro-14-m3-pro-max-2023": {
+      "name": "MacBook Pro 14″ M3 Pro/Max (2023)",
+      "quelle": [
+        "MacBook Pro 14 Zoll M3 Max 2023 (A2992)",
+        "MacBook Pro 14 Zoll M3 Pro 2023 (A2992)"
+      ],
+      "display": null,
+      "akku": 279,
+      "tastatur": 399,
+      "trackpad": 219,
+      "ladeanschluss": 199,
+      "lautsprecher": 149,
+      "reinigung": null,
+      "software": null
+    },
+    "macbook-pro-14-m3-2023": {
+      "name": "MacBook Pro 14″ M3 (2023)",
+      "quelle": [
+        "MacBook Pro 14 Zoll M3 2023 (A2918)"
+      ],
+      "display": null,
+      "akku": 279,
+      "tastatur": 399,
+      "trackpad": 219,
+      "ladeanschluss": 199,
+      "lautsprecher": 149,
+      "reinigung": null,
+      "software": null
+    },
+    "macbook-pro-14-m2-pro-max-2023": {
+      "name": "MacBook Pro 14″ M2 Pro/Max (2023)",
+      "quelle": [
+        "MacBook Pro 14 Zoll M2 Max 2023 (A2779)",
+        "MacBook Pro 14 Zoll M2 Pro 2023 (A2779)"
+      ],
+      "display": null,
+      "akku": 279,
+      "tastatur": 399,
+      "trackpad": 219,
+      "ladeanschluss": 199,
+      "lautsprecher": 149,
+      "reinigung": null,
+      "software": null
+    },
+    "macbook-pro-14-m1-pro-max-2021": {
+      "name": "MacBook Pro 14″ M1 Pro/Max (2021)",
+      "quelle": [
+        "MacBook Pro 14 Zoll M1 Max 2021 (A2442)",
+        "MacBook Pro 14 Zoll M1 Pro 2021 (A2442)"
+      ],
+      "display": null,
+      "akku": 279,
+      "tastatur": 399,
+      "trackpad": 219,
+      "ladeanschluss": 199,
+      "lautsprecher": 149,
+      "reinigung": null,
+      "software": null
+    },
+    "macbook-pro-16-m5-pro-max-2026": {
+      "name": "MacBook Pro 16″ M5 Pro/Max (2026)",
+      "quelle": [
+        "MacBook Pro 16 Zoll M5 Max 2026 (A3186)",
+        "MacBook Pro 16 Zoll M5 Pro 2026 (A3186)"
+      ],
+      "display": null,
+      "akku": {
+        "ab": 299
+      },
+      "tastatur": {
+        "ab": 349
+      },
+      "trackpad": {
+        "ab": 249
+      },
+      "ladeanschluss": {
+        "ab": 199
+      },
+      "lautsprecher": null,
+      "reinigung": null,
+      "software": null
+    },
+    "macbook-pro-16-m4-pro-max-2024": {
+      "name": "MacBook Pro 16″ M4 Pro/Max (2024)",
+      "quelle": [
+        "MacBook Pro 16 Zoll M4 Max 2024 (A3186)",
+        "MacBook Pro 16 Zoll M4 Pro 2024 (A3186)"
+      ],
+      "display": null,
+      "akku": 299,
+      "tastatur": {
+        "ab": 299
+      },
+      "trackpad": {
+        "ab": 179
+      },
+      "ladeanschluss": {
+        "ab": 199
+      },
+      "lautsprecher": {
+        "ab": 149
+      },
+      "reinigung": null,
+      "software": null
+    },
+    "macbook-pro-16-m3-pro-max-2023": {
+      "name": "MacBook Pro 16″ M3 Pro/Max (2023)",
+      "quelle": [
+        "MacBook Pro 16 Zoll M3 Max 2023 (A2991)",
+        "MacBook Pro 16 pouces M3 Pro 2023 (A2991)"
+      ],
+      "display": null,
+      "akku": {
+        "ab": 299
+      },
+      "tastatur": {
+        "ab": 399
+      },
+      "trackpad": {
+        "ab": 219
+      },
+      "ladeanschluss": {
+        "ab": 199
+      },
+      "lautsprecher": {
+        "ab": 149
+      },
+      "reinigung": null,
+      "software": null
+    },
+    "macbook-pro-16-m2-pro-max-2023": {
+      "name": "MacBook Pro 16″ M2 Pro/Max (2023)",
+      "quelle": [
+        "MacBook Pro 16 Zoll M2 Max 2023 (A2780)",
+        "MacBook Pro 16 Zoll M2 Pro 2023 (A2780)"
+      ],
+      "display": null,
+      "akku": 299,
+      "tastatur": {
+        "ab": 399
+      },
+      "trackpad": {
+        "ab": 219
+      },
+      "ladeanschluss": {
+        "ab": 199
+      },
+      "lautsprecher": {
+        "ab": 149
+      },
+      "reinigung": null,
+      "software": null
+    },
+    "macbook-pro-16-m1-pro-max-2021": {
+      "name": "MacBook Pro 16″ M1 Pro/Max (2021)",
+      "quelle": [
+        "MacBook Pro 16 Zoll M1 Max 2021 (A2485)",
+        "MacBook Pro 16 Zoll M1 Pro 2021 (A2485)"
+      ],
+      "display": null,
+      "akku": 299,
+      "tastatur": {
+        "ab": 399
+      },
+      "trackpad": {
+        "ab": 249
+      },
+      "ladeanschluss": null,
+      "lautsprecher": null,
+      "reinigung": null,
+      "software": null
+    },
+    "macbook-pro-16-intel-2019": {
+      "name": "MacBook Pro 16″ Intel (2019)",
+      "quelle": [
+        "MacBook Pro 16 Zoll 2019 (A2141)"
+      ],
+      "display": null,
+      "akku": 249,
+      "tastatur": 219,
+      "trackpad": 189,
+      "ladeanschluss": null,
+      "lautsprecher": null,
+      "reinigung": null,
+      "software": null
+    },
+    "macbook-pro-13-m2-2022": {
+      "name": "MacBook Pro 13″ M2 (2022)",
+      "quelle": [
+        "MacBook Pro 13 Zoll M2 2022 (A2338)"
+      ],
+      "display": 599,
+      "akku": 219,
+      "tastatur": 399,
+      "trackpad": 219,
+      "ladeanschluss": 199,
+      "lautsprecher": 149,
+      "reinigung": null,
+      "software": null
+    },
+    "macbook-pro-13-m1-2020": {
+      "name": "MacBook Pro 13″ M1 (2020)",
+      "quelle": [
+        "MacBook Pro 13 Zoll M1 2020 (A2338)"
+      ],
+      "display": 599,
+      "akku": 219,
+      "tastatur": 399,
+      "trackpad": 219,
+      "ladeanschluss": 199,
+      "lautsprecher": 149,
+      "reinigung": null,
+      "software": null
+    },
+    "macbook-pro-13-intel-2020": {
+      "name": "MacBook Pro 13″ Intel (2020)",
+      "quelle": [
+        "MacBook Pro 13 Zoll Intel 2020 (A2289/A2251)"
+      ],
+      "display": 549,
+      "akku": 219,
+      "tastatur": 399,
+      "trackpad": 219,
+      "ladeanschluss": 199,
+      "lautsprecher": 149,
+      "reinigung": null,
+      "software": null
+    },
+    "macbook-pro-13-2019": {
+      "name": "MacBook Pro 13″ (2019)",
+      "quelle": [
+        "MacBook Pro 13 pouces 2019 (A2159)"
+      ],
+      "display": 549,
+      "akku": 219,
+      "tastatur": 399,
+      "trackpad": 219,
+      "ladeanschluss": 199,
+      "lautsprecher": 149,
+      "reinigung": null,
+      "software": null
+    },
+    "macbook-pro-13-2018": {
+      "name": "MacBook Pro 13″ (2018)",
+      "quelle": [
+        "MacBook Pro 13 Zoll 2018 (A1989)"
+      ],
+      "display": 549,
+      "akku": 219,
+      "tastatur": 399,
+      "trackpad": 219,
+      "ladeanschluss": 199,
+      "lautsprecher": 149,
+      "reinigung": null,
+      "software": null
+    },
+    "macbook-pro-13-2016-2017": {
+      "name": "MacBook Pro 13″ (2016–2017)",
+      "quelle": [
+        "MacBook Pro 13 Zoll 2016 (A1708)",
+        "MacBook Pro 13 Zoll 2017 (A1708)",
+        "MacBook Pro 13 Zoll Touch Bar 2016 (A1706)",
+        "MacBook Pro 13 Zoll Touch Bar 2017 (A1706)"
+      ],
+      "display": 549,
+      "akku": 219,
+      "tastatur": 399,
+      "trackpad": 219,
+      "ladeanschluss": 199,
+      "lautsprecher": 149,
+      "reinigung": null,
+      "software": null
+    },
+    "macbook-pro-13-retina-2012-2015": {
+      "name": "MacBook Pro 13″ Retina (2012–2015)",
+      "quelle": [
+        "MacBook Pro Retina 13 Zoll Anfang 2015 (A1502)",
+        "MacBook Pro Retina 13 Zoll Ende 2012 (A1425)",
+        "MacBook Pro Retina 13 Zoll Ende 2013 (A1502)",
+        "MacBook Pro Retina 13 Zoll Mitte 2014 (A1502)",
+        "MacBook Pro Retina 13 pouces début 2013 (A1425)"
+      ],
+      "display": 449,
+      "akku": 199,
+      "tastatur": 249,
+      "trackpad": 129,
+      "ladeanschluss": 129,
+      "lautsprecher": 99,
+      "reinigung": null,
+      "software": null
+    },
+    "macbook-pro-15-2019": {
+      "name": "MacBook Pro 15″ (2019)",
+      "quelle": [
+        "MacBook Pro 15 Zoll 2019 (A1990)"
+      ],
+      "display": null,
+      "akku": null,
+      "tastatur": null,
+      "trackpad": null,
+      "ladeanschluss": null,
+      "lautsprecher": null,
+      "reinigung": null,
+      "software": null
+    },
+    "macbook-pro-15-2018": {
+      "name": "MacBook Pro 15″ (2018)",
+      "quelle": [
+        "MacBook Pro 15 Zoll (2018) (A1990)"
+      ],
+      "display": null,
+      "akku": 249,
+      "tastatur": 399,
+      "trackpad": 219,
+      "ladeanschluss": 199,
+      "lautsprecher": 149,
+      "reinigung": null,
+      "software": null
+    },
+    "macbook-pro-15-2016-2017": {
+      "name": "MacBook Pro 15″ (2016–2017)",
+      "quelle": [
+        "MacBook Pro 15 Zoll Touch Bar 2016 (A1707)",
+        "MacBook Pro 15 Zoll Touch Bar 2017 (A1707)"
+      ],
+      "display": null,
+      "akku": {
+        "ab": 199
+      },
+      "tastatur": {
+        "ab": 249
+      },
+      "trackpad": {
+        "ab": 149
+      },
+      "ladeanschluss": {
+        "ab": 199
+      },
+      "lautsprecher": {
+        "ab": 149
+      },
+      "reinigung": null,
+      "software": null
+    },
+    "macbook-pro-15-retina-2012-2015": {
+      "name": "MacBook Pro 15″ Retina (2012–2015)",
+      "quelle": [
+        "MacBook Pro Retina 15 Zoll Anfang 2013 (A1398)",
+        "MacBook Pro Retina 15 Zoll Ende 2013 (A1398)",
+        "MacBook Pro Retina 15 Zoll Mitte 2012 (A1398)",
+        "MacBook Pro Retina 15 Zoll Mitte 2014 (A1398)",
+        "MacBook Pro Retina 15 Zoll Mitte 2015 (A1398)"
+      ],
+      "display": null,
+      "akku": {
+        "ab": 219
+      },
+      "tastatur": {
+        "ab": 399
+      },
+      "trackpad": {
+        "ab": 219
+      },
+      "ladeanschluss": {
+        "ab": 199
+      },
+      "lautsprecher": {
+        "ab": 149
+      },
+      "reinigung": null,
+      "software": null
+    },
+    "macbook-12-retina-2015-2017": {
+      "name": "MacBook 12″ Retina (2015–2017)",
+      "quelle": [
+        "MacBook Retina 12 Zoll 2017 (A1534)",
+        "MacBook Retina 12 Zoll Anfang 2015 (A1534)",
+        "MacBook Retina 12 Zoll Anfang 2016 (A1534)"
+      ],
+      "display": 249,
+      "akku": 149,
+      "tastatur": 199,
+      "trackpad": 149,
+      "ladeanschluss": {
+        "ab": 149
+      },
+      "lautsprecher": null,
+      "reinigung": null,
+      "software": null
+    }
+  }
+}

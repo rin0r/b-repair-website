@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ChevronRight, ArrowRight, CheckCircle2, Shield, Info } from "lucide-react";
-import { macbookGruppen, macbookAnzahl, MACBOOK_PREISSEITEN } from "@/lib/macbookModels";
+import { macbookGruppen, macbookAnzahl, MACBOOK_PREISSEITEN, displayAb } from "@/lib/macbookModels";
 
 export const metadata: Metadata = {
   title: "MacBook Reparatur Heimberg & Thun – Air & Pro | B-repair&service",
@@ -166,7 +166,7 @@ export default function MacbookPage() {
             </span>
             <h2 className="font-headline text-3xl sm:text-4xl text-brand-primary">Alle MacBook-Modelle</h2>
             <p className="font-sans text-brand-gray text-sm mt-2">
-              Modell wählen und Reparatur anfragen. Modell nicht dabei?{" "}
+              Modell wählen – Sie sehen sofort alle Reparaturpreise. Modell nicht dabei?{" "}
               <a href="tel:+41764020306" className="text-brand-accent hover:underline font-bold">
                 Einfach anfragen.
               </a>
@@ -195,7 +195,16 @@ export default function MacbookPage() {
                         <span className="min-w-0">
                           <span className="block font-sans font-bold text-brand-primary text-sm">{m.name}</span>
                           <span className="block font-sans text-xs text-brand-gray mt-0.5">
-                            {MACBOOK_PREISSEITEN ? "Preise ansehen" : "Preis anfragen"}
+                            {!MACBOOK_PREISSEITEN ? (
+                              "Preis anfragen"
+                            ) : displayAb(m.slug) ? (
+                              <>
+                                Display ab{" "}
+                                <span className="text-brand-accent font-bold">{displayAb(m.slug)}</span>
+                              </>
+                            ) : (
+                              "Alle Preise ansehen"
+                            )}
                           </span>
                         </span>
                         <ChevronRight className="w-4 h-4 text-brand-gray group-hover:text-brand-accent group-hover:translate-x-0.5 transition-all flex-shrink-0" />
