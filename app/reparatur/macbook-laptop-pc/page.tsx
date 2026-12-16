@@ -301,36 +301,33 @@ export default function MacbookLaptopPcPage() {
             </h2>
             <div className="font-sans text-brand-gray text-sm leading-relaxed space-y-4">
               <p>
-                Ein defekter Computer legt oft Arbeit, Schule oder Freizeit lahm. Statt das Gerät
-                tagelang per Post zu verschicken oder in einer grossen Kette in Bern anzustehen,
-                bringen Sie Ihr <strong>MacBook, Ihren Laptop oder PC</strong> einfach zu uns nach
-                Heimberg – direkt an der Grenze zu Thun und Steffisburg.
+                Statt Ihr Gerät tagelang per Post zu verschicken oder in Bern anzustehen, bringen Sie
+                Ihr <strong>MacBook, Ihren Laptop oder PC</strong> einfach zu uns nach Heimberg –
+                direkt bei Thun und Steffisburg.
               </p>
               <p>
-                Bei der <strong>MacBook Reparatur</strong> kümmern wir uns um MacBook Air und
-                MacBook Pro, vom älteren Intel-Modell bis zum aktuellen Apple-Silicon-Gerät. Bei der{" "}
-                <strong>Laptop Reparatur</strong> helfen wir bei Notebooks von HP, Lenovo, Dell,
-                ASUS, Acer, MSI und Microsoft Surface. Und bei der <strong>PC Reparatur</strong>{" "}
-                finden wir den Fehler in Desktop-, Gaming- und All-in-One-Rechnern.
-              </p>
-              <p>
-                Vor jeder Reparatur steht eine <strong>kostenlose Diagnose</strong>. Danach kennen
-                Sie den Fixpreis und die Dauer – ohne versteckte Kosten. Auch Firmen und KMU in der
-                Region bringen ihre Geschäftsgeräte zu uns.
+                Wir übernehmen die <strong>MacBook Reparatur</strong> (Air und Pro, Intel und Apple
+                Silicon), die <strong>Laptop Reparatur</strong> für HP, Lenovo, Dell, ASUS, Acer und
+                Surface sowie die <strong>PC Reparatur</strong> von Desktop- und Gaming-Rechnern.
+                Nach der <strong>kostenlosen Diagnose</strong> kennen Sie Fixpreis und Dauer – auch
+                für Firmengeräte.
               </p>
             </div>
           </div>
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 content-start">
+          {/* Die Kästen strecken sich auf die Höhe der Textspalte, damit beide Seiten gleich voll sind. */}
+          <div className="grid grid-cols-1 sm:grid-cols-2 sm:grid-rows-2 gap-4">
             {[
               { icon: Search, t: "Kostenlose Diagnose", d: "Wir finden den Fehler, bevor es etwas kostet." },
               { icon: Shield, t: "6 Monate Garantie", d: "Auf jede Reparatur, schriftlich bestätigt." },
               { icon: Lock, t: "Daten bleiben privat", d: "Wir greifen nicht auf Ihre Dateien zu." },
               { icon: MapPin, t: "Lokal in Heimberg", d: "Persönlich vor Ort statt Versand und Call-Center." },
             ].map(({ icon: Icon, t, d }) => (
-              <div key={t} className="p-5 rounded-2xl bg-white border border-brand-border">
-                <Icon className="w-5 h-5 text-brand-accent mb-3" />
-                <h3 className="font-sans font-bold text-brand-primary text-sm mb-1">{t}</h3>
-                <p className="font-sans text-brand-gray text-xs leading-relaxed">{d}</p>
+              <div key={t} className="flex flex-col justify-center p-6 rounded-2xl bg-white border border-brand-border">
+                <div className="w-11 h-11 rounded-xl bg-brand-accent/10 flex items-center justify-center mb-4">
+                  <Icon className="w-5 h-5 text-brand-accent" />
+                </div>
+                <h3 className="font-sans font-bold text-brand-primary text-base mb-1">{t}</h3>
+                <p className="font-sans text-brand-gray text-sm leading-relaxed">{d}</p>
               </div>
             ))}
           </div>
