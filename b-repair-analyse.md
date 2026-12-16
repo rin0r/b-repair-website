@@ -28,7 +28,7 @@ iPhone, Samsung, Huawei, Xiaomi, OnePlus, Google Pixel, Sony Xperia, Motorola
 1. **Schnelligkeit** – Standardreparaturen meist innerhalb von 2 Stunden
 2. **Garantie** – 6 Monate auf alle Reparaturen
 3. **Transparenz** – Fixpreise, keine versteckten Kosten
-4. **Kostenlose Diagnose** – Vor jeder Reparatur
+4. **Fixpreis vorab** – Der Preis steht fest, bevor repariert wird. **Die Diagnose ist NICHT kostenlos** – auf der Website nie „kostenlose/gratis Diagnose“ versprechen (Korrektur vom 16.12.2026).
 5. **Lokal & persönlich** – Direkter Kontakt, kein Call-Center
 
 ## Preispolitik

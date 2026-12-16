@@ -66,7 +66,7 @@ const defekte = [
 
 const steps = [
   { num: "01", title: "Vorbeibringen", desc: "Kommen Sie nach Heimberg oder beschreiben Sie das Problem vorab per WhatsApp – mit Modellbezeichnung, wenn Sie sie kennen." },
-  { num: "02", title: "Kostenlose Diagnose", desc: "Wir prüfen das Gerät und nennen Ihnen Fixpreis und Dauer, bevor irgendetwas gemacht wird." },
+  { num: "02", title: "Prüfung & Fixpreis", desc: "Wir prüfen das Gerät und nennen Ihnen Fixpreis und Dauer, bevor irgendetwas gemacht wird." },
   { num: "03", title: "Reparatur", desc: "Erst nach Ihrer Freigabe legen wir los. Fehlt ein Ersatzteil, bestellen wir es und sagen Ihnen, wann es da ist." },
   { num: "04", title: "Abholen", desc: "Sie holen Ihr Gerät getestet zum vereinbarten Preis ab – mit 6 Monaten Garantie auf die Reparatur." },
 ];
@@ -78,7 +78,7 @@ const faq = [
   },
   {
     q: "Was kostet eine Laptop- oder MacBook-Reparatur?",
-    a: "Das hängt vom Modell und vom Defekt ab – ein Akku für ein älteres MacBook kostet deutlich weniger als ein Display für ein aktuelles MacBook Pro. Die Diagnose ist bei uns kostenlos, und Sie erhalten vor der Reparatur einen verbindlichen Fixpreis ohne versteckte Kosten.",
+    a: "Das hängt vom Modell und vom Defekt ab – ein Akku für ein älteres MacBook kostet deutlich weniger als ein Display für ein aktuelles MacBook Pro. Vor der Reparatur erhalten Sie einen verbindlichen Fixpreis ohne versteckte Kosten.",
   },
   {
     q: "Wie lange dauert die Reparatur?",
@@ -101,13 +101,13 @@ const faq = [
 export const metadata: Metadata = {
   title: "MacBook, Laptop & PC Reparatur Heimberg & Thun | B-repair&service",
   description:
-    "MacBook, Laptop und PC Reparatur in Heimberg bei Thun: Display, Akku, Tastatur, Ladebuchse, SSD, Reinigung und Datenrettung. Kostenlose Diagnose, Fixpreis, 6 Monate Garantie.",
+    "MacBook, Laptop und PC Reparatur in Heimberg bei Thun: Display, Akku, Tastatur, Ladebuchse, SSD, Reinigung und Datenrettung. Fixpreis vorab, 6 Monate Garantie.",
   keywords:
     "MacBook Reparatur Thun, Laptop Reparatur Thun, PC Reparatur Thun, Computer Reparatur Heimberg, Notebook Reparatur Bern, MacBook Akku tauschen, Laptop Display Reparatur, PC Reparatur Steffisburg",
   openGraph: {
     title: "MacBook, Laptop & PC Reparatur in Heimberg bei Thun",
     description:
-      "Kostenlose Diagnose, Fixpreis vor der Reparatur und 6 Monate Garantie – für MacBook, Windows-Laptop und PC.",
+      "Persönliche Beratung, Fixpreis vor der Reparatur und 6 Monate Garantie – für MacBook, Windows-Laptop und PC.",
     locale: "de_CH",
     type: "website",
   },
@@ -186,12 +186,12 @@ export default function MacbookLaptopPcPage() {
           <p className="font-sans text-brand-gray text-base leading-relaxed max-w-2xl mb-8">
             Ihr MacBook startet nicht mehr, der Laptop-Bildschirm ist gesprungen oder der PC wird
             immer langsamer? In unserer Werkstatt in Heimberg bei Thun reparieren wir Computer aller
-            gängigen Marken – mit kostenloser Diagnose, verbindlichem Fixpreis vor der Reparatur und
+            gängigen Marken – mit persönlicher Beratung, verbindlichem Fixpreis vor der Reparatur und
             6 Monaten Garantie. Wählen Sie unten Ihr Gerät.
           </p>
 
           <div className="flex flex-wrap gap-2">
-            {["Kostenlose Diagnose", "Fixpreis vorab", "6 Monate Garantie", "Kein Termin nötig"].map((t) => (
+            {["Persönlich vor Ort", "Fixpreis vorab", "6 Monate Garantie", "Kein Termin nötig"].map((t) => (
               <span
                 key={t}
                 className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full border border-brand-border bg-white text-brand-gray text-xs font-sans font-bold"
@@ -309,7 +309,7 @@ export default function MacbookLaptopPcPage() {
                 Wir übernehmen die <strong>MacBook Reparatur</strong> (Air und Pro, Intel und Apple
                 Silicon), die <strong>Laptop Reparatur</strong> für HP, Lenovo, Dell, ASUS, Acer und
                 Surface sowie die <strong>PC Reparatur</strong> von Desktop- und Gaming-Rechnern.
-                Nach der <strong>kostenlosen Diagnose</strong> kennen Sie Fixpreis und Dauer – auch
+                Nach der <strong>Prüfung</strong> kennen Sie Fixpreis und Dauer – auch
                 für Firmengeräte.
               </p>
             </div>
@@ -317,7 +317,7 @@ export default function MacbookLaptopPcPage() {
           {/* Die Kästen strecken sich auf die Höhe der Textspalte, damit beide Seiten gleich voll sind. */}
           <div className="grid grid-cols-1 sm:grid-cols-2 sm:grid-rows-2 gap-4">
             {[
-              { icon: Search, t: "Kostenlose Diagnose", d: "Wir finden den Fehler, bevor es etwas kostet." },
+              { icon: Search, t: "Fixpreis vorab", d: "Sie kennen den Preis, bevor wir anfangen." },
               { icon: Shield, t: "6 Monate Garantie", d: "Auf jede Reparatur, schriftlich bestätigt." },
               { icon: Lock, t: "Daten bleiben privat", d: "Wir greifen nicht auf Ihre Dateien zu." },
               { icon: MapPin, t: "Lokal in Heimberg", d: "Persönlich vor Ort statt Versand und Call-Center." },
@@ -400,10 +400,10 @@ export default function MacbookLaptopPcPage() {
       <section className="py-14 bg-brand-primary">
         <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="font-headline text-3xl sm:text-4xl text-white mb-3">
-            Computer defekt? Wir schauen ihn kostenlos an.
+            Computer defekt? Wir schauen ihn an.
           </h2>
           <p className="font-sans text-sm mb-8" style={{ color: "#8899AA" }}>
-            Kostenlose Diagnose · Fixpreis vorab · 6 Monate Garantie
+            Persönlich vor Ort · Fixpreis vorab · 6 Monate Garantie
           </p>
           <div className="flex flex-wrap gap-3 justify-center">
             <a

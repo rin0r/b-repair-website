@@ -6,12 +6,12 @@ import { macbookGruppen, macbookAnzahl, MACBOOK_PREISSEITEN, displayAb } from "@
 export const metadata: Metadata = {
   title: "MacBook Reparatur Heimberg & Thun – Air & Pro | B-repair&service",
   description:
-    "MacBook Reparatur in Heimberg bei Thun: Display, Akku, Tastatur, Trackpad und Ladeanschluss für MacBook Air und MacBook Pro (M1 bis M5 und Intel). Kostenlose Diagnose, Fixpreis, 6 Monate Garantie.",
+    "MacBook Reparatur in Heimberg bei Thun: Display, Akku, Tastatur, Trackpad und Ladeanschluss für MacBook Air und MacBook Pro (M1 bis M5 und Intel). Fixpreis vorab, 6 Monate Garantie.",
   keywords:
     "MacBook Reparatur Thun, MacBook Reparatur Heimberg, MacBook Display Reparatur, MacBook Akku tauschen, MacBook Pro Reparatur, MacBook Air Reparatur, MacBook Tastatur Reparatur, MacBook Reparatur Bern",
   openGraph: {
     title: "MacBook Reparatur in Heimberg bei Thun",
-    description: "MacBook Air und MacBook Pro: Modell wählen, Reparatur anfragen. Kostenlose Diagnose und 6 Monate Garantie.",
+    description: "MacBook Air und MacBook Pro: Modell wählen, Preise ansehen. Fixpreis vorab und 6 Monate Garantie.",
     locale: "de_CH",
     type: "website",
   },
@@ -24,7 +24,7 @@ const waHref = (modell: string) =>
 
 const steps = [
   { num: "01", title: "Modell wählen", desc: "Suchen Sie oben Ihr MacBook aus und schreiben Sie uns kurz, was defekt ist." },
-  { num: "02", title: "Kostenlose Diagnose", desc: "Wir prüfen Ihr MacBook in Heimberg und nennen Fixpreis und Dauer, bevor wir starten." },
+  { num: "02", title: "Prüfung & Fixpreis", desc: "Wir prüfen Ihr MacBook in Heimberg und nennen Fixpreis und Dauer, bevor wir starten." },
   { num: "03", title: "Reparatur", desc: "Nach Ihrer Freigabe reparieren wir. Fehlt ein Teil, bestellen wir es und sagen Ihnen, wann es da ist." },
   { num: "04", title: "Abholen", desc: "Sie holen Ihr MacBook getestet ab – mit 6 Monaten Garantie auf die Reparatur." },
 ];
@@ -40,7 +40,7 @@ const faq = [
   },
   {
     q: "Was kostet eine MacBook-Reparatur?",
-    a: "Das hängt vom Modell und vom Defekt ab – ein Akku für ein älteres MacBook Air kostet deutlich weniger als ein Display für ein aktuelles MacBook Pro. Die Diagnose ist kostenlos, und Sie bekommen vor der Reparatur einen verbindlichen Fixpreis.",
+    a: "Das hängt vom Modell und vom Defekt ab – ein Akku für ein älteres MacBook Air kostet deutlich weniger als ein Display für ein aktuelles MacBook Pro. Vor der Reparatur bekommen Sie einen verbindlichen Fixpreis.",
   },
   {
     q: "Bleiben meine Daten erhalten?",
@@ -121,7 +121,7 @@ export default function MacbookPage() {
           <p className="font-sans text-brand-gray text-base leading-relaxed max-w-2xl mb-8">
             Gesprungenes Display, schwacher Akku, klemmende Tastatur oder ein MacBook, das nicht mehr
             lädt? Wir reparieren MacBook Air und MacBook Pro – von älteren Intel-Modellen bis zu den
-            aktuellen M-Chip-Geräten. Mit kostenloser Diagnose, Fixpreis vorab und 6 Monaten Garantie.
+            aktuellen M-Chip-Geräten. Mit persönlicher Beratung, Fixpreis vorab und 6 Monaten Garantie.
           </p>
 
           <div className="flex flex-wrap gap-3 mb-8">
@@ -144,7 +144,7 @@ export default function MacbookPage() {
           </div>
 
           <div className="flex flex-wrap gap-2">
-            {["Kostenlose Diagnose", "Fixpreis vorab", "6 Monate Garantie", "Kein Termin nötig"].map((t) => (
+            {["Persönlich vor Ort", "Fixpreis vorab", "6 Monate Garantie", "Kein Termin nötig"].map((t) => (
               <span
                 key={t}
                 className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full border border-brand-border bg-white text-brand-gray text-xs font-sans font-bold"
@@ -304,7 +304,7 @@ export default function MacbookPage() {
         <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="font-headline text-3xl sm:text-4xl text-white mb-3">MacBook defekt? Wir helfen.</h2>
           <p className="font-sans text-sm mb-8" style={{ color: "#8899AA" }}>
-            Kostenlose Diagnose · Fixpreis vorab · 6 Monate Garantie
+            Persönlich vor Ort · Fixpreis vorab · 6 Monate Garantie
           </p>
           <div className="flex flex-wrap gap-3 justify-center">
             <a

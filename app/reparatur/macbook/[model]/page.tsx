@@ -2,7 +2,7 @@ import { notFound } from "next/navigation";
 import Link from "next/link";
 import {
   ChevronRight, ArrowRight, ArrowLeft, CheckCircle2, Shield, Info,
-  Monitor, BatteryFull, Keyboard, MousePointerClick, Plug, Volume2, Fan, Settings, Search,
+  Monitor, BatteryFull, Keyboard, MousePointerClick, Plug, Volume2, Fan, Settings,
   AlertTriangle, MessageCircle,
 } from "lucide-react";
 import {
@@ -103,14 +103,14 @@ function faqFuer(m: MacbookModell, p: MacbookPreise, e: Eckdaten) {
     {
       q: `Was kostet die Display-Reparatur beim ${m.name}?`,
       a: d
-        ? `Die Display-Reparatur für das ${m.name} kostet bei uns ${d.replace(" ", " ")} inklusive Ersatzteil, Einbau und 6 Monaten Garantie. Den verbindlichen Preis bestätigen wir nach der kostenlosen Diagnose.`
-        : `Den Preis für das Display des ${m.name} nennen wir Ihnen auf Anfrage – schreiben Sie uns kurz per WhatsApp. Die Diagnose ist kostenlos, und Sie erhalten vor der Reparatur einen Fixpreis.`,
+        ? `Die Display-Reparatur für das ${m.name} kostet bei uns ${d.replace(" ", " ")} inklusive Ersatzteil, Einbau und 6 Monaten Garantie. Den verbindlichen Preis bestätigen wir, sobald wir Ihr Gerät gesehen haben.`
+        : `Den Preis für das Display des ${m.name} nennen wir Ihnen auf Anfrage – schreiben Sie uns kurz per WhatsApp. Vor der Reparatur erhalten Sie einen Fixpreis.`,
     },
     {
       q: `Was kostet ein neuer Akku für das ${m.name}?`,
       a: a
         ? `Der Akku-Austausch beim ${m.name} kostet ${a.replace(" ", " ")}. Lohnend ist er, wenn macOS „Service empfohlen“ meldet oder das Gerät nur noch kurz durchhält – danach läuft es wieder einen ganzen Arbeitstag.`
-        : `Den Akku-Preis für das ${m.name} nennen wir Ihnen auf Anfrage per WhatsApp oder Telefon. Die Diagnose ist kostenlos.`,
+        : `Den Akku-Preis für das ${m.name} nennen wir Ihnen auf Anfrage per WhatsApp oder Telefon.`,
     },
     {
       q: `Bleiben meine Daten bei der Reparatur des ${m.name} erhalten?`,
@@ -133,7 +133,7 @@ export async function generateMetadata({ params }: { params: { model: string } }
   const { modell } = data;
   const ab = displayAb(modell.slug);
   const title = `${modell.name} Reparatur Heimberg & Thun${ab ? ` – Display ab ${ab}` : ""} | B-repair&service`;
-  const description = `${modell.name} reparieren lassen in Heimberg bei Thun: Display, Akku, Tastatur, Trackpad und Ladeanschluss zum Fixpreis. Kostenlose Diagnose, 6 Monate Garantie.`;
+  const description = `${modell.name} reparieren lassen in Heimberg bei Thun: Display, Akku, Tastatur, Trackpad und Ladeanschluss zum Fixpreis. Persönlich vor Ort, 6 Monate Garantie.`;
   return {
     title,
     description,
@@ -223,7 +223,7 @@ export default function MacbookModellSeite({ params }: { params: { model: string
 
             <p className="font-sans text-brand-gray text-base leading-relaxed mb-7">
               Display gesprungen, Akku schwach oder Tastatur defekt? Wir reparieren Ihr {modell.name} in
-              unserer Werkstatt in Heimberg bei Thun – mit kostenloser Diagnose, Fixpreis vor der Reparatur
+              unserer Werkstatt in Heimberg bei Thun – mit persönlicher Beratung, Fixpreis vor der Reparatur
               und 6 Monaten Garantie. Unten sehen Sie alle Preise auf einen Blick.
             </p>
 
@@ -244,7 +244,7 @@ export default function MacbookModellSeite({ params }: { params: { model: string
             </div>
 
             <div className="flex flex-wrap gap-2">
-              {["Kostenlose Diagnose", "Fixpreis vorab", "6 Monate Garantie", "Kein Termin nötig"].map((t) => (
+              {["Persönlich vor Ort", "Fixpreis vorab", "6 Monate Garantie", "Kein Termin nötig"].map((t) => (
                 <span key={t} className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full border border-brand-border bg-white text-brand-gray text-xs font-sans font-bold">
                   <CheckCircle2 className="w-3 h-3 text-brand-accent flex-shrink-0" />
                   {t}
@@ -268,23 +268,7 @@ export default function MacbookModellSeite({ params }: { params: { model: string
             </p>
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
-            {/* Diagnose – immer gratis */}
-            <div className="flex flex-col gap-3 p-6 rounded-2xl bg-brand-accent/5 border border-brand-accent/40">
-              <div className="w-11 h-11 rounded-xl bg-brand-accent/15 flex items-center justify-center text-brand-accent flex-shrink-0">
-                <Search className="w-5 h-5" />
-              </div>
-              <div className="flex-1">
-                <h3 className="font-sans font-bold text-brand-primary text-sm mb-1">Diagnose</h3>
-                <p className="font-sans text-brand-gray text-xs leading-relaxed">
-                  Wir finden den Fehler und nennen Ihnen den Fixpreis, bevor wir etwas machen.
-                </p>
-              </div>
-              <div className="flex items-end justify-between gap-2 pt-2 border-t border-brand-accent/20">
-                <span className="font-sans font-bold text-xl text-brand-accent">Gratis</span>
-              </div>
-            </div>
-
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
             {felder.map((f) => {
               const { label, desc, Icon } = meta[f];
               const preis = preisText(preise[f]);
@@ -327,7 +311,7 @@ export default function MacbookModellSeite({ params }: { params: { model: string
           </div>
 
           <p className="mt-5 text-center font-sans text-[11px] text-brand-gray/70">
-            Alle Preise inkl. MwSt. · „ab“ = Preis je nach genauem Modell · Der Fixpreis wird nach der Diagnose bestätigt ·
+            Alle Preise inkl. MwSt. · „ab“ = Preis je nach genauem Modell · Der Fixpreis wird vor der Reparatur bestätigt ·
             Anderer Defekt?{" "}
             <a href="tel:+41764020306" className="text-brand-accent hover:underline font-bold">076 402 03 06</a>
           </p>
@@ -349,7 +333,7 @@ export default function MacbookModellSeite({ params }: { params: { model: string
               </p>
               <p className="font-sans text-brand-gray text-base leading-relaxed mb-4">
                 Statt das {e.reihe} tagelang einzuschicken, bringen Sie es einfach zu uns an den Stationsweg 3 in
-                Heimberg – nur wenige Minuten von Thun und Steffisburg. Nach der kostenlosen Diagnose kennen Sie
+                Heimberg – nur wenige Minuten von Thun und Steffisburg. Nach der Prüfung kennen Sie
                 Fixpreis und Dauer. Erst wenn Sie zustimmen, legen wir los.
               </p>
               <div className="flex items-start gap-3 p-4 rounded-xl bg-brand-surface border border-brand-border mt-6">
@@ -426,7 +410,7 @@ export default function MacbookModellSeite({ params }: { params: { model: string
         <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="font-headline text-3xl sm:text-4xl text-white mb-3">{modell.name} defekt? Wir helfen.</h2>
           <p className="font-sans text-sm mb-8" style={{ color: "#8899AA" }}>
-            Stationsweg 3, 3627 Heimberg · Kostenlose Diagnose · 6 Monate Garantie
+            Stationsweg 3, 3627 Heimberg · Fixpreis vorab · 6 Monate Garantie
           </p>
           <div className="flex flex-wrap gap-3 justify-center">
             <a

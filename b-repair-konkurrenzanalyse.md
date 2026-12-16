@@ -122,7 +122,7 @@ Der Schweizer Smartphone-Reparaturmarkt ist fragmentiert: Neben Hersteller-Servi
 | Reparaturzeit | ✅ ≤ 2h | ⚠️ 2–4h | ❌ 1–5 Tage |
 | Garantie | ✅ 6 Monate | ⚠️ 3 Monate | ✅ 90 Tage |
 | Persönlich | ✅ Direktkontakt | ⚠️ Mittel | ❌ Nein |
-| Diagnose | ✅ Kostenlos | ⚠️ Teils | ⚠️ Teils |
+| Diagnose | ⚠️ Kostenpflichtig | ⚠️ Teils | ⚠️ Teils |
 | Online-Preise | ✅ Transparent | ⚠️ Teils | ❌ Nein |
 | Markenvielfalt | ✅ Alle Marken | ✅ Viele | ❌ Nur Apple |
 
