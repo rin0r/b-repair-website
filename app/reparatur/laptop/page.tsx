@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ChevronRight, ArrowRight, CheckCircle2, Shield, Info } from "lucide-react";
-import { laptopMarken, LAPTOP_MODELLSEITEN } from "@/lib/laptopMarken";
+import { laptopMarken, LAPTOP_MODELLSEITEN, hatPreisseite, laptopPreise, laptopPreisText } from "@/lib/laptopMarken";
 
 export const metadata: Metadata = {
   title: "Laptop Reparatur Heimberg & Thun – HP, Lenovo, Dell, ASUS | B-repair&service",
@@ -151,7 +151,7 @@ export default function LaptopPage() {
             </span>
             <h2 className="font-headline text-3xl sm:text-4xl text-brand-primary">Welche Marke hat Ihr Laptop?</h2>
             <p className="font-sans text-brand-gray text-sm mt-2">
-              Marke und Serie wählen und Reparatur anfragen. MacBook?{" "}
+              Marke und Serie wählen – Sie sehen sofort die Reparaturpreise. MacBook?{" "}
               <Link href="/reparatur/macbook" className="text-brand-accent hover:underline font-bold">Zu den MacBook-Preisen.</Link>
             </p>
           </div>
@@ -189,18 +189,27 @@ export default function LaptopPage() {
                 <p className="font-sans text-sm text-brand-gray mb-4">{m.text}</p>
                 <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
                   {m.serien.map((s) => {
+                    const seite = LAPTOP_MODELLSEITEN && hatPreisseite(s);
+                    const display = seite ? laptopPreisText(laptopPreise(m.slug, s.slug)?.display ?? null) : null;
                     const inhalt = (
                       <>
                         <span className="min-w-0">
                           <span className="block font-sans font-bold text-brand-primary text-sm">{s.name}</span>
                           <span className="block font-sans text-xs text-brand-gray mt-0.5">
-                            {s.info} · {LAPTOP_MODELLSEITEN ? "Preise ansehen" : "Preis anfragen"}
+                            {s.info} ·{" "}
+                            {!seite ? (
+                              "Preis anfragen"
+                            ) : display ? (
+                              <>Display <span className="text-brand-accent font-bold">{display}</span></>
+                            ) : (
+                              "Preise ansehen"
+                            )}
                           </span>
                         </span>
                         <ChevronRight className="w-4 h-4 text-brand-gray group-hover:text-brand-accent group-hover:translate-x-0.5 transition-all flex-shrink-0" />
                       </>
                     );
-                    return LAPTOP_MODELLSEITEN ? (
+                    return seite ? (
                       <Link key={s.slug} href={`/reparatur/laptop/${m.slug}/${s.slug}`} className={kartenKlasse}>
                         {inhalt}
                       </Link>

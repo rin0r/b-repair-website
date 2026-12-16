@@ -1,0 +1,44 @@
+{
+  "_hinweis": "Preise Laptop-Reparatur je Serie. 'standard' gilt für jede Serie; unter 'serien' (Schlüssel 'marke/serie') nur die Abweichungen eintragen. Zahl = Fixpreis in CHF, {\"ab\": Zahl} = Startpreis, null = auf Anfrage (WhatsApp). Quelle: Repair&Shop, Stand 16.12.2026 – Standard = deren allgemeine Laptop-Ab-Preise, Surface = deren Modellpreise.",
+  "standard": {
+    "display": { "ab": 139 },
+    "akku": { "ab": 99 },
+    "tastatur": null,
+    "ladebuchse": null,
+    "scharnier": null,
+    "reinigung": null,
+    "ssd": null,
+    "software": null
+  },
+  "serien": {
+    "microsoft-surface/surface-laptop": {
+      "display": { "ab": 359 },
+      "akku": { "ab": 249 },
+      "ladebuchse": 499,
+      "software": 99
+    },
+    "microsoft-surface/surface-laptop-go": {
+      "display": { "ab": 399 },
+      "akku": 249,
+      "ladebuchse": 499,
+      "software": 99
+    },
+    "microsoft-surface/surface-laptop-studio": {
+      "display": null,
+      "akku": 399,
+      "ladebuchse": 499,
+      "software": 99
+    },
+    "microsoft-surface/surface-book": {
+      "display": { "ab": 249 },
+      "akku": { "ab": 199 },
+      "ladebuchse": { "ab": 339 },
+      "ssd": { "ab": 399 },
+      "software": 99
+    },
+    "microsoft-surface/surface-pro": {
+      "display": null,
+      "akku": null
+    }
+  }
+}

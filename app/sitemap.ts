@@ -1,6 +1,7 @@
 import type { MetadataRoute } from "next";
 import { brandSlugs, modelPageParams } from "@/lib/repairData";
 import { alleMacbooks, MACBOOK_PREISSEITEN } from "@/lib/macbookModels";
+import { laptopSeiten, LAPTOP_MODELLSEITEN } from "@/lib/laptopMarken";
 
 /* Produktiv-Domain. Bei einem Domainwechsel NEXT_PUBLIC_SITE_URL setzen. */
 const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL ?? "https://b-repair.ch").replace(/\/$/, "");
@@ -37,6 +38,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
     })),
     ...(MACBOOK_PREISSEITEN ? alleMacbooks : []).map((m) => ({
       url: `${SITE_URL}/reparatur/macbook/${m.slug}`,
+      changeFrequency: "monthly" as const,
+      priority: 0.7,
+    })),
+    ...(LAPTOP_MODELLSEITEN ? laptopSeiten : []).map(({ marke, serie }) => ({
+      url: `${SITE_URL}/reparatur/laptop/${marke.slug}/${serie.slug}`,
       changeFrequency: "monthly" as const,
       priority: 0.7,
     })),
