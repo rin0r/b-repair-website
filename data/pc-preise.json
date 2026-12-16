@@ -1,0 +1,93 @@
+{
+  "_hinweis": "Preise PC-Reparatur je Gerät. 'standard' gilt für jedes Gerät; unter 'geraete' (Schlüssel 'kategorie/geraet') nur Abweichungen. Zahl = Fixpreis in CHF, {\"ab\": Zahl} = Startpreis, null = auf Anfrage (WhatsApp). Welche Positionen ein Gerät überhaupt zeigt, steht in lib/pcKategorien.ts. Quelle Apple-Preise: Repair&Shop, Stand 16.12.2026.",
+  "standard": {
+    "display": null,
+    "netzteil": null,
+    "grafikkarte": null,
+    "mainboard": null,
+    "ssd": null,
+    "aufruesten": null,
+    "reinigung": null,
+    "anschluesse": null,
+    "software": null,
+    "datenrettung": null
+  },
+  "geraete": {
+    "apple-mac/imac-24-m1-m4": {
+      "software": 119,
+      "display": {
+        "ab": 549
+      },
+      "mainboard": {
+        "ab": 379
+      },
+      "reinigung": {
+        "ab": 149
+      },
+      "netzteil": {
+        "ab": 269
+      },
+      "ssd": 199,
+      "anschluesse": 179
+    },
+    "apple-mac/imac-21-5-27-intel": {
+      "software": 119,
+      "display": {
+        "ab": 399
+      },
+      "mainboard": {
+        "ab": 329
+      },
+      "reinigung": {
+        "ab": 139
+      },
+      "netzteil": {
+        "ab": 219
+      },
+      "ssd": 199,
+      "anschluesse": 179
+    },
+    "apple-mac/mac-mini": {
+      "software": 119,
+      "mainboard": {
+        "ab": 319
+      },
+      "reinigung": {
+        "ab": 129
+      },
+      "netzteil": {
+        "ab": 199
+      },
+      "ssd": 199,
+      "anschluesse": 179
+    },
+    "apple-mac/mac-studio": {
+      "software": 119,
+      "mainboard": {
+        "ab": 399
+      },
+      "reinigung": {
+        "ab": 169
+      },
+      "netzteil": {
+        "ab": 299
+      },
+      "ssd": 249,
+      "anschluesse": 179
+    },
+    "apple-mac/mac-pro": {
+      "software": 119,
+      "mainboard": {
+        "ab": 389
+      },
+      "reinigung": {
+        "ab": 169
+      },
+      "netzteil": {
+        "ab": 299
+      },
+      "ssd": 249,
+      "anschluesse": 179
+    }
+  }
+}

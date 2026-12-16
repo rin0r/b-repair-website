@@ -4,7 +4,7 @@ import {
   ChevronRight, ArrowRight, CheckCircle2, Shield, Info,
   Search, Zap, Cpu, HardDrive, Fan, Settings, ArrowUpCircle, Database,
 } from "lucide-react";
-import { pcKategorien, PC_PREISSEITEN } from "@/lib/pcKategorien";
+import { pcKategorien, PC_PREISSEITEN, hatPcPreisseite, pcPreise, pcPreisText } from "@/lib/pcKategorien";
 
 export const metadata: Metadata = {
   title: "PC Reparatur Heimberg & Thun – Desktop, Gaming-PC & iMac | B-repair&service",
@@ -169,7 +169,7 @@ export default function PcPage() {
             </span>
             <h2 className="font-headline text-3xl sm:text-4xl text-brand-primary">Welchen PC haben Sie?</h2>
             <p className="font-sans text-brand-gray text-sm mt-2">
-              Gerät wählen und Reparatur anfragen. Laptop?{" "}
+              Gerät wählen – Sie sehen die Reparaturpreise. Laptop?{" "}
               <Link href="/reparatur/laptop" className="text-brand-accent hover:underline font-bold">Zur Laptop-Reparatur.</Link>
             </p>
           </div>
@@ -204,18 +204,32 @@ export default function PcPage() {
                 <p className="font-sans text-sm text-brand-gray mb-4">{k.text}</p>
                 <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
                   {k.geraete.map((g) => {
+                    const seite = PC_PREISSEITEN && hatPcPreisseite(g);
+                    const p = seite ? pcPreise(k.slug, g.slug) : undefined;
+                    const hinweis = p?.display
+                      ? { label: "Display", text: pcPreisText(p.display) }
+                      : p?.netzteil
+                        ? { label: "Netzteil", text: pcPreisText(p.netzteil) }
+                        : null;
                     const inhalt = (
                       <>
                         <span className="min-w-0">
                           <span className="block font-sans font-bold text-brand-primary text-sm">{g.name}</span>
                           <span className="block font-sans text-xs text-brand-gray mt-0.5">
-                            {g.info} · {PC_PREISSEITEN ? "Preise ansehen" : "Preis anfragen"}
+                            {g.info} ·{" "}
+                            {!seite ? (
+                              "Preis anfragen"
+                            ) : hinweis ? (
+                              <>{hinweis.label} <span className="text-brand-accent font-bold">{hinweis.text}</span></>
+                            ) : (
+                              "Preise ansehen"
+                            )}
                           </span>
                         </span>
                         <ChevronRight className="w-4 h-4 text-brand-gray group-hover:text-brand-accent group-hover:translate-x-0.5 transition-all flex-shrink-0" />
                       </>
                     );
-                    return PC_PREISSEITEN ? (
+                    return seite ? (
                       <Link key={g.slug} href={`/reparatur/pc/${k.slug}/${g.slug}`} className={kartenKlasse}>
                         {inhalt}
                       </Link>
