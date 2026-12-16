@@ -40,6 +40,57 @@ Der Schweizer Smartphone-Reparaturmarkt ist fragmentiert: Neben Hersteller-Servi
 - Günstig, aber 5–10 Tage Wartezeit
 - Kein persönlicher Kontakt, Datenschutzbedenken
 
+### 6. Repair&Shop Bern – Preise MacBook, Mac & Laptop (Stand 16.12.2026)
+- **Standort:** Neuengasse 7, 3011 Bern · +41 31 333 60 00 · bern@repairandshop.ch
+- **Öffnungszeiten:** Mo–Mi & Fr 09:00–18:00, **Do geschlossen**, Sa 10:00–16:00
+- **Kette** mit vielen Filialen in der Schweiz, bietet auch **Post-Reparatur ab Thun** an
+- **Versprechen:** 6 Monate Garantie, „Festpreise inkl. Teile, Arbeit und MwSt.“; Dauer bei MacBooks laut eigenen FAQ **24–48 h** (B-repair: ≤ 2 h)
+- **Quelle:** https://repairandshop.ch/standorte/bern und alle Modellseiten unter `/macbook-reparatur/`, `/mac-reparatur/`, `/surface-reparatur/`. Die Preise gelten schweizweit, nicht nur für Bern.
+- **Vollständige Liste:** `konkurrenz/repairandshop-pc-mac-2026-12.csv` (144 Modelle, 1'365 Preise)
+
+**Ab-Preise auf der Bern-Seite (CHF)**
+
+| Gerät | Display | Akku | Tastatur | Ladebuchse | Logic Board | Wasserschaden |
+|---|---|---|---|---|---|---|
+| MacBook | ab 169 | ab 99 | ab 219 | ab 89 | auf Anfrage | ab 549 |
+| Laptop (HP, Lenovo, Dell, ASUS …) | ab 139 | ab 99 | auf Anfrage | auf Anfrage | auf Anfrage | – |
+| Microsoft Surface | ab 199 | ab 149 | auf Anfrage | auf Anfrage | – | – |
+
+**Spannen je Gerätefamilie laut Modellseiten (CHF)**
+
+| Familie (Modelle) | Display | Akku | Tastatur/Topcase | Trackpad | Ladeanschluss | Lüfter/Reinigung | Diagnose |
+|---|---|---|---|---|---|---|---|
+| MacBook Air (22) | 169–699 | 99–249 | 249–299 | 139–169 | 119–149 | 139 | – |
+| MacBook Pro (69) | 249–599 | 99–367 | 99–449 | 89–339 | 89–219 | 69–399 | 49–149 |
+| MacBook 12"/13" alt (14) | 249 | 99–149 | 99–199 | 89–149 | 89–149 | 79–249 | 49 |
+| iMac (12) | 399–749 | – | – | – | – | 139–189 | 49 |
+| Mac mini (6) | – | – | – | – | – | 129–159 | 49 |
+| Mac Studio (4) | – | – | – | – | – | 169–189 | 49 |
+| Mac Pro (3) | – | – | – | – | – | 169–199 | 49 |
+| Surface Laptop/Book (9) | 249–659 | 199–399 | – | – | 339–499 | – | – |
+
+- **Desktop-Macs:** Logic Board 319–489, Netzteil 199–389, SSD 149–229, Thunderbolt/I/O-Anschlüsse 179–249
+- **Surface:** SSD 399, Windows-Installation 99, Wasserschaden-Behandlung 99
+- **Windows-Laptops (HP, Lenovo, Dell, ASUS, Acer):** keine Modellpreise online, nur die Ab-Preise oben
+
+**Wichtige Modelle (CHF)**
+
+| Modell | Display | Akku | Tastatur | Trackpad | Ladeanschluss |
+|---|---|---|---|---|---|
+| MacBook Air 13" M1 (2020) | 649 | 179 | 249 | 139 | 119 |
+| MacBook Air 13" M2 (2022) | 699 | 199 | 299 | 169 | 149 |
+| MacBook Air 13" M3 (2024) | 549 | 219 | 299 | 169 | 149 |
+| MacBook Air 15" M2/M3 | 899* | 229/249 | 299 | 169 | 149 |
+| MacBook Pro 13" M1/M2 | 599 | 219 | 399 | 219 | 199 |
+| MacBook Pro 14" M1–M5 | 899* | 279 | 225–399 | 219 | 199 |
+| MacBook Pro 16" M1–M5 | 899* | 299–367 | 299–449 | 179–339 | 199–219 |
+| iMac 24" M1 / M3 / M4 | 549 / 599 / 649 | – | – | – | – |
+| Surface Laptop 4 / 5 | 359 / 659 | 249 | – | – | 499 |
+
+**Vorsicht bei den Daten:** \*CHF 899 steht auf 117 MacBook-Pro-Positionen, sogar bei „Fehlerdiagnose“ und „Lüfterreinigung“. Das ist ein Platzhalter (vermutlich „auf Anfrage“) und ist in den Spannen oben nicht enthalten. Viele Leistungen erscheinen auf einer Modellseite mehrfach unter gleichem Namen mit unterschiedlichem Preis. Hier steht jeweils der günstigste Preis.
+
+**Chance für B-repair:** Repair&Shop nennt für aktuelle MacBook-Pro-Displays keine echten Preise und braucht 24–48 h. Klare Fixpreise und Reparatur am selben Tag wären ein deutlicher Vorteil.
+
 ---
 
 ## Positionierung B-repair&service
