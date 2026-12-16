@@ -41,7 +41,7 @@ const geraete = [
   {
     key: "pc",
     href: "/reparatur/pc",
-    fertig: false,
+    fertig: true,
     icon: Monitor,
     name: "PC",
     titel: "PC Reparatur",
